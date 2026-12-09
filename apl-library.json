@@ -1,20 +1,20 @@
 {
-  "name": "uipath_llm_client",
-  "package": "uipath-llm-client",
-  "version": "1.0.0",
-  "title": "مكتبة uipath_llm_client — مكتبة uipath للغة APL للغة APL",
-  "description": "مكتبة uipath للغة APL. كلمات عربية للغة APL تلف حزمة uipath.",
-  "entry": "uipath_llm_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "uipath-llm-client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "uipath_llm_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-uipath_llm_client"
+ "name": "uipath_llm_client",
+ "package": "uipath-llm-client",
+ "version": "1.0.0",
+ "title": "مكتبة uipath_llm_client للغة APL",
+ "description": "مكتبة uipath للغة APL. كلمات عربية للغة APL تلف حزمة uipath.",
+ "entry": "uipath_llm_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "uipath-llm-client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "uipath_llm_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-uipath_llm_client"
 }
