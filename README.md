@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة uipath_llm_client للغة APL
 
 مكتبة uipath للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `uipath`.
